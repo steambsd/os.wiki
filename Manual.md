@@ -1,4 +1,8 @@
-Welcome to the os SteamBSD!
+# Welcome to the os SteamBSD!
+## It is Free OS!
+### Ejoy
+
+
 
 1. About
 2. Installation
