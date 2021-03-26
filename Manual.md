@@ -6,5 +6,7 @@
 
 1. About
 2. Installation
-`DF -H`
-`chmod + x run`
+
+***
+<br>`DF -H`
+<br>`chmod + x run`
